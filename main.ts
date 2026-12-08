@@ -5,7 +5,8 @@
 // ("somebody noticed"); the wit is the guest list escalating from
 // three strangers to a dog to "one very confused pigeon". One concrete
 // scene, cut mid-action, with specific numbers instead of a generic
-// compliment. No explanation of why it is sweet, no second sentence,
+// compliment — three strangers, a dog, one pigeon. No explanation of
+// why it is sweet, no second sentence,
 // no moral — the sentence ends the moment the warmth lands.
 // Judge mapping: (1) plainly one sentence that would make a stranger
 // smile; (2) genuine warmth — being seen doing something kind;
